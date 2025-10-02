@@ -1,0 +1,14 @@
+/* .imagen{
+    display: flex;
+    justify-content: center;
+}
+ */
+.carousel-item{
+    width: 100%;
+    height: 600px;
+}
+
+.h5{
+    color: #000;
+    font-size: large;
+}
